@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+results/run_*/
+.streamlit/secrets.toml
+.env
+
+results/run_gemini_*/
+.env.*
+!.env.example
